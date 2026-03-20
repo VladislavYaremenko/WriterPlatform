@@ -1,0 +1,15 @@
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Application.cs\bin\Debug\net8.0\WriterPlatform.Application.deps.json
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Application.cs\bin\Debug\net8.0\WriterPlatform.Application.dll
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Application.cs\bin\Debug\net8.0\WriterPlatform.Application.pdb
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Application.cs\bin\Debug\net8.0\WriterPlatform.Domain.dll
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Application.cs\bin\Debug\net8.0\WriterPlatform.Domain.pdb
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Application.cs\obj\Debug\net8.0\WriterPlatform.Application.csproj.AssemblyReference.cache
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Application.cs\obj\Debug\net8.0\WriterPlatform.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Application.cs\obj\Debug\net8.0\WriterPlatform.Application.AssemblyInfoInputs.cache
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Application.cs\obj\Debug\net8.0\WriterPlatform.Application.AssemblyInfo.cs
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Application.cs\obj\Debug\net8.0\WriterPlatform.Application.csproj.CoreCompileInputs.cache
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Application.cs\obj\Debug\net8.0\WriterPl.F394FCD4.Up2Date
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Application.cs\obj\Debug\net8.0\WriterPlatform.Application.dll
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Application.cs\obj\Debug\net8.0\refint\WriterPlatform.Application.dll
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Application.cs\obj\Debug\net8.0\WriterPlatform.Application.pdb
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Application.cs\obj\Debug\net8.0\ref\WriterPlatform.Application.dll

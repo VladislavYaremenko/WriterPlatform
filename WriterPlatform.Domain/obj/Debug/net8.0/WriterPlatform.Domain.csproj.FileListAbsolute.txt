@@ -1,0 +1,11 @@
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Domain\bin\Debug\net8.0\WriterPlatform.Domain.deps.json
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Domain\bin\Debug\net8.0\WriterPlatform.Domain.dll
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Domain\bin\Debug\net8.0\WriterPlatform.Domain.pdb
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Domain\obj\Debug\net8.0\WriterPlatform.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Domain\obj\Debug\net8.0\WriterPlatform.Domain.AssemblyInfoInputs.cache
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Domain\obj\Debug\net8.0\WriterPlatform.Domain.AssemblyInfo.cs
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Domain\obj\Debug\net8.0\WriterPlatform.Domain.csproj.CoreCompileInputs.cache
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Domain\obj\Debug\net8.0\WriterPlatform.Domain.dll
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Domain\obj\Debug\net8.0\refint\WriterPlatform.Domain.dll
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Domain\obj\Debug\net8.0\WriterPlatform.Domain.pdb
+C:\Users\minga\OneDrive\Рабочий стол\WriterPlatform\WriterPlatform.Domain\obj\Debug\net8.0\ref\WriterPlatform.Domain.dll
